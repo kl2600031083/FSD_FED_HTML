@@ -1,0 +1,32 @@
+body
+{
+    background-color: rebeccapurple;
+    font-family: Arial;
+    text-align: center;
+
+
+}
+/*styling of heading*/
+h1
+{
+    color: antiquewhite;
+    font-size: 20px;
+}
+/*styling of paragraph*/
+p
+{
+    color: chartreuse;
+    font-size: 50px;
+}
+h2
+{
+    color: lavenderblush;
+}
+button
+{
+    background-color: brown;
+    color: aliceblue;
+    padding: 10px,20px;
+    border: none;
+
+}

@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+header{
+    background-color: aqua;
+    text-align: center;
+    padding: 0;
+}
+header h1{
+    margin: 0;
+    padding: 20px;
+}
+article{
+    background-color: lightgoldenrodyellow;
+    padding: 15px;
+    margin-bottom: 5px;
+}
+nav{
+    background-color: bisque;
+    text-align: center;
+    padding: 12px;
+}
+footer{
+    background-color: pink;
+    text-align: center;
+    padding: 10px;
+}footer p{
+    margin: 5px;
+    background-color: lightgreen;
+    color: red;
+}
+nav a{
+    margin: 10px;
+    background-color: lightblue;
+    text-decoration: underline;
+    font-size: 12px;
+    
+}

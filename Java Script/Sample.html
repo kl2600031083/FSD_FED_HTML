@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script</title>
+</head>
+<body>
+    <h1>Change the HTML content</h1>
+    <h2 id="hcontent"> welcome to Java Script.</h2>
+    <h3>Hello Java Script!</h3>
+    <button onclick="changeColor('pink')">pink</button>
+    <button onclick="changeColor('gray')">gray</button>
+    <script>
+        function changeColor(color) {
+            document.body.style.backgroundColor = color;
+        }
+    </script>
+    <button type="button" onclick="document.getElementById('hcontent').innerHTML='Hello!'">Click Me!</button>
+</body>
+</html>

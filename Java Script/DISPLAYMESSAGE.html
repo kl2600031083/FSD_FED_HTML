@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mul Numbers</title>
+</head>
+<body>
+    <h2>Mul Numbers</h2>
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+    <br/><br/>
+    <h3 id="sum">Mulitipcation will appear here</h3>
+    <h3 id="div">Division will appear here</h3>
+    <script>
+        function mulNumbers() {
+       let a=Number(document.getElementById("num1").value);
+       let b=Number(document.getElementById("num2").value);
+        let mul=a*b;
+        document.getElementById("sum").innerHTML="mul is: "+mul;
+        }
+        function divNumbers(){
+          let a=Number(document.getElementById("num1").value);
+          let b=Number(document.getElementById("num2").value);
+          let div=a/b;
+        document.getElementById("div").innerHTML="div is: "+div;
+        }
+    </script>
+    <button onclick="mulNumbers()">MUL</button>
+    <button onclick="divNumbers()">DIV</button>
+</body>
+</html>
